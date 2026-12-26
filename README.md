@@ -16,7 +16,7 @@
 <!-- Picture 3: Middle lace -->
 <img src="1000107163.png" width="100%" alt="Ornamental lace">
 <!-- Your own centered text -->
-<h1>Your title here</h1>
+<h1>🏛  :  𝗧𝗵🅔  𝗔rchitēct </h1>
 <p>
   ❤︎ ིྀིྀ༷.˳˳ ˳˳.⋅◟ ͜🪵ׁ ˋ͈ॢ˙ॱ⋅.˳˳.⋅𝖾st . 2026̺͆ ˳˳.𓈒 ✚ 𓂂 ❤︎ ˳˳🏹⃟⎯⎯ .⋅ॱ˙ 💴🧉 ‧̥𝄒𝄒۪۪ ஓ̽.  ˙ॱ⋅.˳˳.⋅ ⊹ ₊ ♡⃘𓈒  s̥̊h͜͡[̲̅e]  /  a̻[̲̅n̤̮y̺͆ 
         ♪♪ ᩖᰰㅤᰮ🐦‍🔥 (2009 ू᪥ུ͋ ‧̥𝄒𝄒۪۪ ). 𝗘𝒏fρ ᩖᰰ 🗝️🐡𐩕 ིྀིྀ༷.˳  
