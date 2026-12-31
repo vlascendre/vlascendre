@@ -13,7 +13,7 @@ my instagram
 
 &nbsp; ✦ &nbsp;
 
-<a href="absolutionrot.atabook.org" style="color:#8B2635; text-decoration:none;">
+<a href="https://absolutionrot.atabook.org/" style="color:#8B2635; text-decoration:none;">
 my atabook
 </a>
 
